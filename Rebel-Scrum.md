@@ -6,4 +6,4 @@ Welcome to Rebel Scrum's intro page!
 * Ethan Carpenter, co-Secretary 
 * Jonathan Julien, Customer Liaison
 * Tara Yadav, Integration Liaison
-* Gagan Biradar, Team Leader
+* Gagan Biradar
