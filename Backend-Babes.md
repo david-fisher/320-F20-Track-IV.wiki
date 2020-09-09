@@ -9,6 +9,9 @@
 #### Customer Liaison: Jakob Kreuze
 #### Integration Liaison: Haoyuan Ren
 
+#### Team Member: Younghoon Jeong
+#### Team Member: Xiaoran Wei
+
 ## Stack
 
 - Django
