@@ -14,5 +14,7 @@
 
 ## Stack
 
-- Django
+- React | Front-end
+- Node/Express | Back-end
+- PostgreSQL | DB
 
