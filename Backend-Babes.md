@@ -5,11 +5,10 @@
 ## Roles
 
 #### Team Leader: A.J. Uppal
-#### Secretary: Sumant Reddy Teegala
+#### Secretary: Younghoon Jeong, Sumant Teegala
 #### Customer Liaison: Jakob Kreuze
 #### Integration Liaison: Haoyuan Ren
 
-#### Team Member: Younghoon Jeong
 #### Team Member: Xiaoran Wei
 
 ## Stack
